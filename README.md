@@ -10,7 +10,7 @@ A PyTorch implementation of text classification using LSTM with attention mechan
 │   ├── lstm_attention.py    # LSTM with attention model
 │   └── lstm_attention_model.pt  # Saved model (after training)
 ├── data/                     # Data directory
-│   └── train.txt            # Training data (optional)
+│   └── IMDB Dataset.csv            # Training data (optional)
 ├── train.py                 # Training script
 ├── utils.py                 # Utility functions (dataset, vocab building)
 └── requirements.txt         # Python dependencies
@@ -58,7 +58,7 @@ python train.py
 ```
 
 The script will:
-1. Load data from `data/train.txt` (or create sample data)
+1. Load data from `data/IMDB Dataset.csv`
 2. Build vocabulary from the texts
 3. Split data into train/validation sets (80/20)
 4. Train the model for 10 epochs
